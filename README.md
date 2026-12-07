@@ -6,6 +6,18 @@ I explore how clear interfaces and thoughtful product decisions can make everyda
 
 [Design portfolio](https://www.behance.net/hassanatoyediran) · [GitHub projects](https://github.com/Hasoye?tab=repositories)
 
+## Featured project — P.O.V.A
+
+**AI-integrated consumer product verification · In active development**
+
+Exploring how artificial intelligence and thoughtful experience design can help consumers make more informed purchasing decisions.
+
+**My role:** Founder, Product Designer & AI Product Builder.
+
+**Technology:** Next.js, TypeScript and Gemini AI.
+
+*Source code and proprietary technology remain confidential.*
+
 ## Selected product explorations
 
 | Project | Focus | Status |
